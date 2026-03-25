@@ -1,6 +1,7 @@
 import chalk from "chalk";
 
-export const prompt = `Generate exactly 10 multiple choice questions about games.
+export const buildPrompt = (topic = "games") => 
+`Generate exactly 10 multiple choice questions about ${topic}.
 Return only valid JSON (no markdown, no extra text).
 Return exactly this schema: {"questions":[{"question":"string","answers":["a","b","c","d"],"correct":1}]}.
 "questions" must contain exactly 10 items.
@@ -8,7 +9,7 @@ Each answers array must contain exactly 4 non-empty strings in random order.
 "correct" must be an integer 1-4 and must match the correct option after randomization.
 If any item is invalid, regenerate the full response until valid.`;
 
-export async function runQuiz({ openai, input, promptText = prompt }) {
+export async function runQuiz({ openai, input, promptText = buildPrompt() }) {
   const response = await openai.chat.completions.create({
     model: "gpt-4o-mini",
     messages: [{ role: "user", content: promptText }],
@@ -16,7 +17,6 @@ export async function runQuiz({ openai, input, promptText = prompt }) {
 
   const data = JSON.parse(response.choices[0].message.content);
   const questions = data.questions;
-  console.log(chalk.blue("🌍 Quiz started!\n"));
 
   let score = 0;
   for (let i = 0; i < questions.length; i++) {
