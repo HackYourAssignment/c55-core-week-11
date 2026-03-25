@@ -59,6 +59,10 @@ build/Release
 node_modules/
 jspm_packages/
 
+# Package lock files
+task-2/package-lock.json
+task-1/package-lock.json
+
 # Snowpack dependency directory (https://snowpack.dev/)
 web_modules/
 
@@ -155,4 +159,3 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
-
