@@ -6,6 +6,10 @@ Thumbs.db
 # hyf
 .hyf/score.json
 
+# task-2
+task-2/node_modules/
+task-2/.env
+
 # Editor and IDE settings
 .vscode/
 .idea/
