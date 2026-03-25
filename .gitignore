@@ -155,4 +155,9 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+# Dependencies
+node_modules/
+
+# Environment Variables (Keep your API keys secret!)
+.env
 
