@@ -6,14 +6,14 @@ import { fetchQuizQuestions } from './app.js';
 
 async function main() {
   try {
-    console.log(chalk.gray('🤖 Generating your quiz...'));
+    console.log(chalk.gray('Generating your quiz...'));
 
     const questions = await fetchQuizQuestions('Capital Cities of the World');
 
     const game = new QuizGame(questions);
     game.start();
   } catch (err) {
-    console.error(chalk.red('\n💥 Error:'), err.message);
+    console.error(chalk.red('\n Error:'), err.message);
     console.log(chalk.yellow('Tip: Ensure your API Key is valid and has credits!'));
   }
 }

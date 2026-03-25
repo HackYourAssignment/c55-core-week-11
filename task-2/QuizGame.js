@@ -20,7 +20,7 @@ export class QuizGame {
         console.log(chalk.green('✔ Correct!\n'));
         this.score++;
       } else {
-        console.log(chalk.red(`✘ Wrong! Correct: ${q.answers[q.correctIndex]}\n`));
+        console.log(chalk.red(`X Wrong! Correct: ${q.answers[q.correctIndex]}\n`));
       }
     });
 
