@@ -1,0 +1,24 @@
+{
+  "name": "c55-core-week-11",
+  "version": "1.0.0",
+  "description": "The week 11 assignment for the HackYourFuture Core program can be found at the following link: https://hub.hackyourfuture.nl/core-program-week-11-assignment",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Unlock7/c55-core-week-11.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Unlock7/c55-core-week-11/issues"
+  },
+  "homepage": "https://github.com/Unlock7/c55-core-week-11#readme",
+  "dependencies": {
+    "vitest": "^4.1.1"
+  }
+}
